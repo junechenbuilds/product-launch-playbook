@@ -2,6 +2,14 @@
 
 A Claude skill that guides solo builders through the entire product launch journey — from idea to ship.
 
+## Why I Built This
+
+I was building 4+ products at the same time and kept hitting the same wall — every new idea meant repeating the same steps: competitive research, spec writing, prototyping, getting feedback, figuring out marketing. Same process, different product, over and over.
+
+So I stopped building products for 1.5 hours and built this skill instead. It encodes the entire launch process once so I never have to remember "what comes next?" again. Now when I switch between projects, the playbook picks up where I left off and tells me exactly what to do.
+
+If you're juggling multiple ideas and tired of repeating yourself, this is for you.
+
 ## What It Does
 
 This skill acts as your product launch co-pilot, orchestrating a proven multi-phase process:
